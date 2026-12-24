@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>首页 · 野坯手作陶器｜电商店铺 · Visual Coding 网站开发 · 中等</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%239A4A2C'/%3E%3Cpath d='M8%2012h16c0%207-3%2011-8%2011s-8-4-8-11z' fill='%23FBF9F4'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body data-page="index">
+<a class="skip" href="#main">跳到主要内容</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="shop-name" data-role="shop-name" href="index.html">野坯手作陶器</a>
+    <nav class="site-nav" aria-label="主导航">
+      <a href="index.html" aria-current="page">全部商品</a>
+      <a href="cart.html">购物车<span class="badge"><span id="cart-count">0</span><span class="sr-only"> 件</span></span></a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap">
+      <h1 class="hero-title" id="hero-title" data-role="hero-title">土是野的，器是慢的</h1>
+      <p class="hero-sub" data-role="hero-sub">野坯手作陶器 · 一间两个人的小窑，每件都经拉坯、修坯、施釉、窑烧，尺寸与釉色略有出入。</p>
+    </div>
+  </section>
+  <div class="wrap shop">
+    <aside class="rail" aria-labelledby="rail-title">
+      <h2 class="rail-title" id="rail-title">分类</h2>
+      <ul class="rail-list" id="category-list"></ul>
+    </aside>
+    <section class="listing" aria-labelledby="listing-title">
+      <div class="listing-head">
+        <h2 class="section-title" id="listing-title" data-role="section-title">全部商品</h2>
+        <p class="listing-count" id="listing-count" data-role="aux" aria-live="polite">24 件</p>
+      </div>
+      <ul class="cards" id="product-list"></ul>
+      <p class="empty-note" id="listing-empty" hidden>这个分类下暂时没有商品。</p>
+    </section>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="wrap"><p>演示站点 · 店名、商品、价格与订单都是为本单编的</p></div>
+</footer>
+<script src="assets/catalog.js" charset="utf-8"></script>
+<script src="assets/cart.js" charset="utf-8"></script>
+</body>
+</html>

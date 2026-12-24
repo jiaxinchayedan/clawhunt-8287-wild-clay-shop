@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>购物车 · 野坯手作陶器｜电商店铺 · Visual Coding 网站开发 · 中等</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%239A4A2C'/%3E%3Cpath d='M8%2012h16c0%207-3%2011-8%2011s-8-4-8-11z' fill='%23FBF9F4'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body data-page="cart">
+<a class="skip" href="#main">跳到主要内容</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="shop-name" data-role="shop-name" href="index.html">野坯手作陶器</a>
+    <nav class="site-nav" aria-label="主导航">
+      <a href="index.html">全部商品</a>
+      <a href="cart.html" aria-current="page">购物车<span class="badge"><span id="cart-count">0</span><span class="sr-only"> 件</span></span></a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="wrap">
+  <h1 class="page-title" data-role="page-title">购物车</h1>
+  <section id="cart-filled" hidden>
+    <ul class="cart-list" id="cart-list"></ul>
+    <div class="cart-foot">
+      <span class="cart-total-label">合计</span>
+      <span class="cart-total" id="cart-total" data-role="cart-total">¥0.00</span>
+      <a class="btn btn-primary" href="checkout.html" data-role="btn-primary">去结算</a>
+    </div>
+  </section>
+  <section class="empty" id="cart-empty" hidden>
+    <h2 class="section-title" data-role="section-title">购物车还是空的</h2>
+    <p data-role="body-text">去挑几件称手的器物吧。</p>
+    <a class="btn btn-outline" href="index.html">看看全部商品</a>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="wrap"><p>演示站点 · 店名、商品、价格与订单都是为本单编的</p></div>
+</footer>
+<script src="assets/catalog.js" charset="utf-8"></script>
+<script src="assets/cart.js" charset="utf-8"></script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+# 文本一律按 LF 检出：判定脚本的逐字节比对在 Windows 克隆后也要成立
+* text=auto eol=lf
+*.svg text eol=lf
+*.png binary
+*.jpg binary
+*.mp4 binary

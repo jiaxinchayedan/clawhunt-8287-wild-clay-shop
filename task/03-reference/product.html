@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>商品详情 · 野坯手作陶器｜电商店铺 · Visual Coding 网站开发 · 中等</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%239A4A2C'/%3E%3Cpath d='M8%2012h16c0%207-3%2011-8%2011s-8-4-8-11z' fill='%23FBF9F4'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body data-page="product">
+<a class="skip" href="#main">跳到主要内容</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="shop-name" data-role="shop-name" href="index.html">野坯手作陶器</a>
+    <nav class="site-nav" aria-label="主导航">
+      <a href="index.html">全部商品</a>
+      <a href="cart.html">购物车<span class="badge"><span id="cart-count">0</span><span class="sr-only"> 件</span></span></a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="wrap">
+  <nav class="crumb" id="crumb" aria-label="面包屑">
+    <ol>
+      <li><a href="index.html">首页</a></li>
+      <li><a id="crumb-cat" href="index.html">分类</a></li>
+      <li id="crumb-name" aria-current="page">商品</li>
+    </ol>
+  </nav>
+  <div class="product" id="product" hidden>
+    <div class="product-info">
+      <p class="product-cat" id="p-cat"></p>
+      <h1 class="page-title" id="p-name" data-role="page-title"></h1>
+      <p class="detail-price" id="p-price" data-role="detail-price"></p>
+      <p class="detail-glaze" data-role="aux">釉色：<span id="p-glaze"></span></p>
+      <div class="glaze-options" id="glaze-options" role="radiogroup" aria-label="釉色"></div>
+      <div class="qty-row">
+        <span class="qty-label" id="qty-label">数量</span>
+        <div class="stepper" role="group" aria-labelledby="qty-label">
+          <button type="button" class="step-btn" id="qty-dec" aria-label="减少数量">−</button>
+          <input class="qty-input" id="qty" type="number" inputmode="numeric" min="1" max="20" step="1" value="1" aria-labelledby="qty-label">
+          <button type="button" class="step-btn" id="qty-inc" aria-label="增加数量">+</button>
+        </div>
+        <span class="qty-hint">每款釉色限购 20 件</span>
+      </div>
+      <button type="button" class="btn btn-primary" id="add-cart" data-role="btn-primary">加入购物车</button>
+      <p class="tip" id="tip" role="status" aria-live="polite"></p>
+    </div>
+    <div class="product-media">
+      <img id="p-image" alt="" width="400" height="300">
+    </div>
+  </div>
+  <section class="empty" id="product-missing" hidden>
+    <h1 class="page-title" data-role="page-title">找不到这件器物</h1>
+    <p>它可能已经下架，或者链接里的编号不对。</p>
+    <a class="btn btn-outline" href="index.html">看看全部商品</a>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="wrap"><p>演示站点 · 店名、商品、价格与订单都是为本单编的</p></div>
+</footer>
+<script src="assets/catalog.js" charset="utf-8"></script>
+<script src="assets/cart.js" charset="utf-8"></script>
+</body>
+</html>
